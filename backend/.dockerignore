@@ -3,7 +3,6 @@
 /node_modules
 /vendor
 npm-debug.log
-composer.lock
 .env
 .env.*
 .idea
